@@ -1,0 +1,56 @@
+Business Source License 1.1 (BUSL-1.1)
+
+Licensor: Mustapha Ismail
+Licensor Email: mustaphaismail0107@gmail.com
+
+Licensed Work: Quantum-Sync Identity (QSI)
+License Version: 1.1
+
+--------------------------------------------------------------------------------
+BUSINESS SOURCE LICENSE 1.1
+
+Use of the Licensed Work is governed by the Business Source License 1.1.
+
+You may make use of the Licensed Work in non-production environments and for
+non-commercial purposes only.
+
+Commercial use, production deployments, resale, or offering the Licensed Work as
+a service requires a separate Production Use License explicitly granted by the
+Licensor (Mustapha Ismail).
+
+--------------------------------------------------------------------------------
+ADDITIONAL TERMS
+
+1. No Competition:
+   You may not use, modify, or distribute the Licensed Work to create a
+   competitor system or product similar to Quantum-Sync Identity (QSI).
+
+2. No Open-Sourcing:
+   You may not relicense, publish, or distribute the Licensed Work under
+   open-source licenses without explicit written approval from the Licensor.
+
+3. Attribution:
+   You must preserve this license notice and credit the original creator,
+   Mustapha Ismail, in all copies or substantial portions of the Licensed Work.
+
+4. Non-Transferable:
+   This license may not be transferred, sublicensed, or sold.
+
+--------------------------------------------------------------------------------
+LIMITATION OF LIABILITY
+
+The Licensed Work is provided “as is,” without warranty of any kind. The
+Licensor is not liable for damages arising from the use of the Licensed Work.
+
+--------------------------------------------------------------------------------
+TERMINATION
+
+The license is immediately terminated if:
+- the terms are violated,
+- unauthorized commercial use occurs,
+- or attribution is removed.
+
+Upon termination, all rights under this license cease immediately.
+
+--------------------------------------------------------------------------------
+END OF LICENSE
