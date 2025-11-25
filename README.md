@@ -81,15 +81,65 @@ Your architecture diagram clearly shows:
 Located at:  
 `docs/architecture-diagram.png`
 
+📌 Wave 2 Deliverables (Functional Architecture + Live Deployment)
+✔️ BlockDAG Awakening Testnet Deployment
 
-## 📌 Deployment (Wave 1)
-The project will be deployed using:
+All QSI core components and identity modules have been successfully deployed on the BlockDAG Awakening Testnet.
 
-**Ganache (local blockchain)**  
-→ Because BlockDAG IDE is currently down.
+🔐 Contract Addresses (Verified)
 
-Later waves will deploy to BlockDAG Testnet/Mainnet.
+🔹 Core Layer
+Component	Address
+QSIRegistry.sol	0xd1288aA95EA2f4a3333f61EFD2B507De196BC977
+QSICore.sol	0xbb5323427AAf8bd6f903764c812d68d4bFE96869
+EvolutionEngine.sol	0xDf898d641E805D4aBdC2F22798c24BdCd6866D87
 
+🔹 Modular Human Identity Layer
+Module	Purpose	Address
+AchievementModule.sol	Captures measurable milestones and progress	0xCd7f6bC02386c8dae780589863C10f3ABA18f7C9
+BehaviorModule.sol	Tracks community & behavioral impact	0x2aE563170B004cFDeCC2e034FD951eb2fd71D15b
+IntegrityModule.sol	Evaluates moral consistency & trustworthiness	0x9f784b0F86dc026c82E5ED8594d24D578b00f29e
+SkillModule.sol	Measures technical competence & abilities	0x65CC6ca77D5bF97036e6d7aA3678c5B424869d20
+
+
+🧠 Functional Identity Architecture (Wave 2)
+
+QSI is now operational across 3 core layers:
+
+✅ 1. Registry → Identity Mapping
+
+Assigns ownership
+
+Maps user → identity contract
+
+✅ 2. Core Identity Layer (QSICore)
+
+Entry point for user identity
+
+Connects to all modules
+
+Handles validation and role permissions
+
+✅ 3. Evolution Engine (AI-Ready)
+
+Future oracle integration
+
+Human progress scoring
+
+Adaptive reputation engine
+
+This modular design ensures:
+
+✔️ Low gas usage
+✔️ High scalability
+✔️ Replaceable modules
+✔️ Independent upgrades
+
+🚀 Wave 2 Progress Summary
+
+During Wave 2, the core Quantum-Sync Identity architecture was successfully deployed to the BlockDAG Awakening Testnet.
+Each module operates independently and can evolve the user identity dynamically using real-world progress.
+The system is now ready for Wave 3 — smart contract interaction, logic integration, and UI demonstration.
 
 ## 👤 Author & Maintainer
 **Mustapha Ismail**  
