@@ -81,65 +81,115 @@ Your architecture diagram clearly shows:
 Located at:  
 `docs/architecture-diagram.png`
 
-📌 Wave 2 Deliverables (Functional Architecture + Live Deployment)
-✔️ BlockDAG Awakening Testnet Deployment
 
-All QSI core components and identity modules have been successfully deployed on the BlockDAG Awakening Testnet.
+## 📌 Wave 2 Deliverables (Functional Architecture + Live Deployment)
 
-🔐 Contract Addresses (Verified)
+All QSI core components and identity modules have been successfully deployed on the **BlockDAG Awakening Testnet** and verified on-chain.
 
-🔹 Core Layer
-Component	Address
-QSIRegistry.sol	0xd1288aA95EA2f4a3333f61EFD2B507De196BC977
-QSICore.sol	0xbb5323427AAf8bd6f903764c812d68d4bFE96869
-EvolutionEngine.sol	0xDf898d641E805D4aBdC2F22798c24BdCd6866D87
+### 🔐 Contract Addresses (Verified)
 
-🔹 Modular Human Identity Layer
-Module	Purpose	Address
-AchievementModule.sol	Captures measurable milestones and progress	0xCd7f6bC02386c8dae780589863C10f3ABA18f7C9
-BehaviorModule.sol	Tracks community & behavioral impact	0x2aE563170B004cFDeCC2e034FD951eb2fd71D15b
-IntegrityModule.sol	Evaluates moral consistency & trustworthiness	0x9f784b0F86dc026c82E5ED8594d24D578b00f29e
-SkillModule.sol	Measures technical competence & abilities	0x65CC6ca77D5bF97036e6d7aA3678c5B424869d20
+#### 🔹 Core Layer
+
+| Contract           | Address                                                          |
+|--------------------|------------------------------------------------------------------|
+| QSIRegistry.sol    | `0xd1288aA95EA2f4a3333f61EFD2B507De196BC977`                     |
+| QSICore.sol        | `0xbb5323427AAf8bd6f903764c812d68d4bFE96869`                     |
+| EvolutionEngine.sol| `0xDf898d641E805D4aBdC2F22798c24BdCd6866D87`                     |
+
+#### 🔹 Modular Human Identity Layer
+
+| Module                 | Purpose                                          | Address                                                          |
+|------------------------|--------------------------------------------------|------------------------------------------------------------------|
+| AchievementModule.sol  | Captures measurable milestones and progress      | `0xCd7f6bC02386c8dae780589863C10f3ABA18f7C9`                     |
+| BehaviorModule.sol     | Tracks community & behavioral impact             | `0x2aE563170B004cFDeCC2e034FD951eb2fd71D15b`                     |
+| IntegrityModule.sol    | Evaluates moral consistency & trustworthiness    | `0x9f784b0F86dc026c82E5ED8594d24D578b00f29e`                     |
+| SkillModule.sol        | Measures technical competence & abilities        | `0x65CC6ca77D5bF97036e6d7aA3678c5B424869d20`                     |
+
+🔎 **Explorer:** Awakening Testnet – `https://awakening.bdagscan.com`  
+(Each contract above is verifiable on-chain)
 
 
-🧠 Functional Identity Architecture (Wave 2)
+## 🧠 Functional Identity Architecture (Wave 2)
 
 QSI is now operational across 3 core layers:
 
-✅ 1. Registry → Identity Mapping
+### ✅ 1. Registry → Identity Mapping  
+- Assigns ownership  
+- Maps user wallet → QSI identity contract  
 
-Assigns ownership
+### ✅ 2. Core Identity Layer (QSICore)  
+- Entry point for user identity  
+- Connects to all modules  
+- Handles validation and role permissions  
 
-Maps user → identity contract
-
-✅ 2. Core Identity Layer (QSICore)
-
-Entry point for user identity
-
-Connects to all modules
-
-Handles validation and role permissions
-
-✅ 3. Evolution Engine (AI-Ready)
-
-Future oracle integration
-
-Human progress scoring
-
-Adaptive reputation engine
+### ✅ 3. Evolution Engine (AI-Ready)  
+- Future oracle / AI integration  
+- Human progress scoring logic  
+- Adaptive reputation engine (long-term)
 
 This modular design ensures:
 
-✔️ Low gas usage
-✔️ High scalability
-✔️ Replaceable modules
-✔️ Independent upgrades
+- ✔️ Low gas usage  
+- ✔️ High scalability  
+- ✔️ Replaceable modules  
+- ✔️ Independent upgrades  
 
-🚀 Wave 2 Progress Summary
+### 🚀 Wave 2 Progress Summary
 
-During Wave 2, the core Quantum-Sync Identity architecture was successfully deployed to the BlockDAG Awakening Testnet.
-Each module operates independently and can evolve the user identity dynamically using real-world progress.
-The system is now ready for Wave 3 — smart contract interaction, logic integration, and UI demonstration.
+During Wave 2, the core Quantum-Sync Identity architecture was successfully deployed to the BlockDAG Awakening Testnet.  
+Each module operates independently and can evolve the user identity dynamically using real-world progress.  
+
+The system has moved from **documentation (Wave 1)** → to a **live modular architecture (Wave 2)** and is now ready for MVP integration in Wave 3.
+
+---
+
+## 📌 Wave 3 — MVP & First Interaction (Planned Scope)
+
+Wave 3 will focus on turning the deployed contracts into a **usable MVP** that a real user can interact with.
+
+Planned goals for Wave 3:
+
+### 🎯 1. Basic QSI dApp (Web or Minimal UI)
+- Connect via MetaMask / compatible wallet to **BlockDAG Awakening Testnet**
+- Detect if the user already has a QSI identity
+- Simple interface to:
+  - Register a new identity (if none exists)
+  - View linked modules (Achievement, Skill, Behavior, Integrity)
+  - Display core identity info (wallet + identity address)
+
+### 🎯 2. Read & Display On-Chain Data
+- Read user identity from `QSIRegistry` / `QSICore`
+- Display module-related data per identity (e.g., achievement count, basic scores)
+- Show transaction status (pending, confirmed) for identity-related actions
+
+### 🎯 3. First Interaction Flows
+Example MVP user journeys:
+
+- **“Register My Identity”**  
+  User clicks a button → transaction sent → registry/core update → identity created.
+
+- **“View My Identity Profile”**  
+  User connects wallet → dApp fetches identity & basic module values → displays them.
+
+These flows do not need to be feature-complete, but must prove that:
+
+- The front-end can talk to deployed contracts  
+- The protocol can be used by a real end user  
+- Identity is more than theory — it is **usable**
+
+### 🎯 4. Developer Experience & Docs
+
+For Wave 3, the repo will also include:
+
+- A short **MVP setup guide** (how to run the dApp against Awakening Testnet)  
+- Example calls / scripts to:
+  - read identity data
+  - simulate module updates (where appropriate)
+- Screenshots / GIFs of the MVP in action
+
+> Wave 3 is the **MVP bridge** between protocol design and real user interaction.  
+> It proves that Quantum-Sync Identity can be used in practice, not just in theory.
+
 
 ## 👤 Author & Maintainer
 **Mustapha Ismail**  
