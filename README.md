@@ -92,7 +92,7 @@ All QSI core components and identity modules have been successfully deployed on 
 
 | Contract           | Address                                                          |
 |--------------------|------------------------------------------------------------------|
-| QSIRegistry.sol    | `0xd1288aA95EA2f4a3333f61EFD2B507De196BC977`                     |
+| QSIRegistry.sol    | `0x16d030A888E4c18EadC8DfD0034fa8B1c309a616`                     |
 | QSICore.sol        | `0xbb5323427AAf8bd6f903764c812d68d4bFE96869`                     |
 | EvolutionEngine.sol| `0xDf898d641E805D4aBdC2F22798c24BdCd6866D87`                     |
 
@@ -143,7 +143,45 @@ The system has moved from **documentation (Wave 1)** → to a **live modular arc
 
 ---
 
-## 📌 Wave 3 — MVP & First Interaction (Planned Scope)
+📌 Wave 3 Progress (Live Interaction Achieved)
+
+Quantum-Sync Identity is now LIVE and interactive on the BlockDAG Awakening Testnet.
+
+The dApp successfully:
+
+Connects to a Web3 wallet using ethers.js
+
+Detects the current user account and network
+
+Reads the user’s identity state on-chain
+
+Displays the correct identity contract address when registered
+
+Updates UI state dynamically based on registry mapping
+
+🧪 Evidence of Successful Interaction
+
+Example UI output:
+
+Connected: 0xABCD... | chainId: 1043
+
+Your Identity Address:
+0x691B3FAc466bBBD0625e343D8d191F6530D2C4c3
+
+Identity registered in block 3898734
+
+📸 Live Testnet UI Screenshot  
+(Shows connected wallet & identity contract)
+![QSI Wave 3 Screenshot](docs/wave3-UI-screenshot.png)
+
+
+This proves full connectivity:
+
+Frontend → Wallet → BlockDAG RPC → Smart Contract → Back to UI
+
+The foundation is now working, enabling the next phase: identity creation and evolution.
+
+## 📌 Wave 3 — MVP & First Interaction (Ongoing Work)
 
 Wave 3 will focus on turning the deployed contracts into a **usable MVP** that a real user can interact with.
 
