@@ -70,6 +70,7 @@ connectBtn.onclick = async () => {
 };
 
 // ------------- READ IDENTITY (view) -------------
+
 async function checkIdentity() {
   try {
     if (!provider || !userAddress) {
@@ -84,19 +85,26 @@ async function checkIdentity() {
 
     if (!identityAddr || identityAddr.toLowerCase() === zeroAddress.toLowerCase()) {
       setStatus(identityAddressEl, "No identity registered yet.");
+      
+      // Button should allow registration
+      registerBtn.disabled = false;
+      registerBtn.textContent = "Register Identity";
+      registerBtn.classList.remove("disabled");
     } else {
       setStatus(identityAddressEl, identityAddr);
+
+      // Button should become disabled after identity exists
       registerBtn.disabled = true;
-      registerBtn.textcontent = "Identity Registered"
+      registerBtn.textContent = "Identity Registered";
+      registerBtn.classList.add("disabled");
     }
   } catch (err) {
-    console.error("Error reading identity from registry:", err);
-    setStatus(
-      identityAddressEl,
-      "Failed to read identity (check network / registry address)."
-    );
+    console.error("Error reading identity:", err);
+    setStatus(identityAddressEl, "Failed to read identity.");
   }
 }
+
+
 
 // ------------- REGISTER IDENTITY (transaction) -------------
 registerBtn.onclick = async () => {
